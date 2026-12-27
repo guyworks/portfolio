@@ -1,53 +1,106 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Selected motion, graphic design and 3D work by Narongrit."><title>Narongrit — Design, Motion & 3D</title>
-<style>
-:root{--paper:#f8f6f1;--ink:#171717;--line:#cbc7bf;--purple:#4d2582}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 'Inter','Helvetica Neue',Arial,sans-serif}a{color:inherit}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid #7c3bc5;outline-offset:5px}.wrap{width:min(1440px,calc(100% - 104px));margin:auto}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:1.35rem;letter-spacing:-.075em;font-weight:800;text-decoration:none}.brand i{font-style:normal;color:#7743a9}.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}.nav a:not(.brand){font-size:.9rem;text-decoration:none}.nav a:hover,.footer a:hover{text-decoration:underline}.hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:540px;min-height:clamp(485px,43vw,630px);overflow:hidden;margin-top:20px;background:radial-gradient(ellipse at 80% 25%,#c4a0fa 0%,transparent 49%),radial-gradient(ellipse at 84% 81%,#ff9b6b 0%,transparent 47%),radial-gradient(ellipse at 57% 57%,#f4a8d1 0%,transparent 50%),#f4eee7}.hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:url('data:image/webp;base64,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');mix-blend-mode:multiply}.intro{position:relative;z-index:2;padding:46px 0 50px clamp(24px,5vw,82px);max-width:fit-content}.eyebrow,.tag{font-size:.79rem;letter-spacing:.12em;text-transform:uppercase;font-weight:750}.intro h1{font-size:clamp(65px,9vw,158px);line-height:.84;letter-spacing:-.09em;margin:24px 0 26px;font-weight:800}.intro h1 span{display:block}.intro h1 span+span{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;letter-spacing:-.09em}.intro p{font-size:clamp(15px,1.35vw,19px);margin:0 0 27px}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px}.button{background:#181717;color:white;border:1px solid #181717;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 19px;text-decoration:none;cursor:pointer}.button:hover{background:#452363}.reel{background:transparent;color:var(--ink);border-color:#292323}.reel:hover{background:#fff7}.scene{position:absolute;inset:0 0 0 40%;z-index:0}.scene canvas{display:block;width:100%;height:100%}.scene figcaption{position:absolute;right:24px;bottom:20px;font-size:.73rem;letter-spacing:.12em;text-transform:uppercase}.scene{margin:0}.section{padding:62px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}.heading h2,.about h2{font-size:clamp(39px,6vw,87px);letter-spacing:-.075em;line-height:.96;margin:0}.projects{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}.project{grid-column:span 4;display:block;width:100%;border:0;background:transparent;text-align:left;color:inherit;padding:0;cursor:pointer}.thumb{position:relative;display:block;aspect-ratio:1.34;overflow:hidden;background:#eddafa}.thumb img{object-position:center 41%;width:100%;height:100%;object-fit:cover;transition:transform .35s}.project:last-child img{object-position:center 47%}.project:hover img{transform:scale(1.045)}.thumb:after{content:"+";position:absolute;right:12px;bottom:12px;background:var(--paper);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:1.25rem}.project h3{font-size:clamp(20px,2vw,30px);letter-spacing:-.04em;margin:11px 0 1px;line-height:1.12}.tag{display:block;margin-top:7px;color:#59495c}.about{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);align-items:start}.about p{max-width:50ch;margin:0;font-size:1.1rem}.footer{padding:24px 0;display:flex;justify-content:space-between;border-top:1px solid var(--line);gap:16px}dialog{max-width:min(760px,calc(100% - 30px));width:100%;max-height:90dvh;background:var(--paper);border:1px solid #222;padding:24px;color:var(--ink)}dialog::backdrop{background:#21152ab0}.dialog-head{display:flex;justify-content:space-between;align-items:start;gap:14px}.dialog-head h2{font-size:clamp(28px,5vw,50px);line-height:1;letter-spacing:-.06em;margin:0 0 16px}.close{background:transparent;border:1px solid #777;min-width:42px;min-height:42px;font-size:22px;cursor:pointer}.media img,.media video{display:block;width:100%;max-height:61dvh;object-fit:contain;background:#1b1620}.description{margin-bottom:0}.thai{font-family:Tahoma,sans-serif}.scene-note{color:#48254e}
-@media(max-width:900px){.wrap{width:calc(100% - 48px)}.projects{gap:14px}.hero{min-height:495px}}
-@media(max-width:650px){.wrap{width:calc(100% - 32px)}.nav{height:59px}.nav ul{gap:17px}.hero{min-height:0;display:flex;flex-direction:column;align-items:stretch;margin-top:12px}.intro{padding:34px 21px 4px}.intro h1{font-size:clamp(59px,15vw,100px);margin:15px 0}.intro p{margin-bottom:17px}.scene{position:relative;inset:auto;height:clamp(235px,70vw,360px)}.scene figcaption{right:13px;bottom:9px}.section{padding:44px 0}.projects{grid-template-columns:1fr;gap:25px}.project{grid-column:auto}.thumb{aspect-ratio:1.6}.about{grid-template-columns:1fr}.heading{margin-bottom:16px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9f7f2">
+  <title>Narongrit Panyapad — Graphic Design, Motion &amp; 3D</title>
+  <meta name="description" content="Selected graphic design, motion and 3D work by Narongrit Panyapad, a visual designer based in Bangkok.">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
+  <script defer src="assets/vendor/three.min.js"></script>
+  <script defer src="portfolio.js"></script>
+  <script defer src="vortex.js"></script>
 </head>
-<body id="top"><header class="nav wrap"><a class="brand" href="#top">narongrit<i>.</i></a><nav aria-label="Main navigation"><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li></ul></nav></header>
-<main class="wrap">
-<section class="hero" aria-labelledby="hero-title"><div class="intro"><div class="eyebrow">Narongrit Panyapad</div><h1 id="hero-title"><span>Design in</span><span>motion.</span></h1><p>Graphic Design / Motion Graphics / 3D</p><div class="actions"><a class="button" href="#work">Explore work</a><button class="button reel" type="button" data-project="reel">Play showreel</button></div></div><figure class="scene"><canvas id="sculpture" role="img" aria-label="A rotating iridescent 3D ribbon"></canvas><figcaption class="scene-note">Interactive 3D</figcaption></figure></section>
-<section id="work" class="section"><div class="heading"><h2>Selected work</h2></div><div class="projects">
-<button class="project" data-project="bevita"><span class="thumb"><img src="bevita.webp" alt="Bevita campaign artwork" loading="lazy"></span><h3>Bevita</h3><span class="tag">Graphic Design</span></button>
-<button class="project" data-project="film"><span class="thumb"><img src="film.webp" alt="3D character from the Selected Works showreel" loading="lazy"></span><h3>3D Character Work</h3><span class="tag">3D Animation</span></button>
-<button class="project" data-project="reel"><span class="thumb"><img src="reel.webp" alt="Narongrit Selected Works showreel still" loading="lazy"></span><h3>Selected Works</h3><span class="tag">Motion Graphics</span></button>
-</div></section>
-<section id="about" class="about section"><h2>About me</h2><p class="thai" lang="th">ผมณรงค์ฤทธิ์ ทำงานด้านกราฟิกและมัลติมีเดียที่ Bevita และเรียน Computer Graphics & Multimedia ที่มหาวิทยาลัยพะเยา ผมสนใจการนำงานกราฟิก โมชั่น และ 3D มาช่วยเล่าเรื่อง โดยใช้ Blender เป็นเครื่องมือหลักในงาน 3D ผลงานจบของผมคือแอนิเมชันสั้นเรื่อง “เงาแห่งเหยี่ยวแสงของราชินี” จากชีวประวัติพระนางจามเทวี</p></section>
-<footer class="footer"><strong>Narongrit</strong><a href="#top">Back to top</a></footer>
-</main>
-<dialog id="details" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title"></h2><form method="dialog"><button class="close" aria-label="Close">×</button></form></div><div class="media"></div><p class="description thai" lang="th"></p></dialog>
-<script>
-const projects={
-  bevita:{name:'Bevita',image:'bevita.webp',text:'งานกราฟิกสำหรับแบรนด์ดูแลเส้นผมและหนังศีรษะ ครอบคลุมแบนเนอร์เว็บไซต์ งานออกแบบสื่อผลิตภัณฑ์ และงานรีทัชภาพสินค้า'},
-  film:{name:'3D Character Work',image:'film.webp',text:'ตัวอย่างงานตัวละคร 3D จากโมชั่นพอร์ต Selected Works'},
-  reel:{name:'Narongrit — Selected Works',image:'reel.webp',video:'showreel.mp4',text:'โมชั่นพอร์ตที่นำผลงานมาจัดวางด้วย Swiss typography, พื้นไล่สีแบบ mesh gradient และองค์ประกอบ 3D'}
-};
-const dialog=document.querySelector('#details');
-const media=dialog.querySelector('.media');
-for(const button of document.querySelectorAll('[data-project]')){
-  button.addEventListener('click',()=>{
-    const project=projects[button.dataset.project];
-    const asset=document.createElement(project.video?'video':'img');
-    if(project.video){
-      asset.controls=true; asset.playsInline=true; asset.preload='metadata'; asset.poster=project.image;
-    }else{ asset.alt=project.name; }
-    asset.src=project.video||project.image;
-    dialog.querySelector('h2').textContent=project.name;
-    dialog.querySelector('p').textContent=project.text;
-    media.replaceChildren(asset);
-    dialog.showModal();
-  });
-}
-dialog.addEventListener('close',()=>media.replaceChildren());
-dialog.addEventListener('click',event=>{
-  const bounds=dialog.getBoundingClientRect();
-  if(event.target===dialog&&(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom))dialog.close();
-});
-</script>
-<script src="sculpture.js"></script>
-</body></html>
+<body id="top">
+  <header class="masthead">
+    <a class="logo" href="#top" aria-label="Narongrit Panyapad, home">
+      <svg viewBox="0 0 66 38" aria-hidden="true" fill="currentColor">
+        <path d="M0 37V1h10l15 20V1h10v36H25L10 17v20z"/>
+        <path fill-rule="evenodd" d="M32 1h19C70 1 70 28 51 28h-9v9H32zm10 9v9h8c7 0 7-9 0-9z"/>
+      </svg>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <button class="showreel" data-project="reel" aria-label="Play showreel"><span class="play"></span>Showreel</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="journey" aria-labelledby="name">
+      <div class="stage">
+        <div class="mesh" aria-hidden="true"></div>
+        <div class="art" aria-hidden="true">
+          <img src="assets/art/flea.webp" alt="">
+          <img src="assets/art/winter.webp" alt="">
+          <img src="assets/art/crystal.webp" alt="">
+          <img src="assets/art/amber.webp" alt="">
+          <img src="assets/art/aqua.webp" alt="">
+          <img src="assets/art/coffee.webp" alt="">
+          <img src="assets/art/tea.webp" alt="">
+          <img src="assets/art/chaba.webp" alt="">
+          <img src="assets/art/loki.webp" alt="">
+        </div>
+        <div class="signature">
+          <h1 id="name">Narongrit <em>Panyapad</em></h1>
+          <p>Graphic Design <i></i> Motion <i></i> 3D</p>
+        </div>
+        <div class="introduction">
+          <h2>Hi, I’m <em>Guy.</em></h2>
+          <p>I’m a visual designer in Bangkok. I work across graphic design, motion and 3D, from product campaigns to animated short films.</p>
+          <a href="#work">View selected work</a>
+        </div>
+        <div class="stage-foot">
+          <div class="location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10.5"/><ellipse cx="12" cy="12" rx="5" ry="10.5"/>
+              <path d="M1.5 12h21M3.5 6.3Q12 10 20.5 6.3M3.5 17.7Q12 14 20.5 17.7"/>
+            </svg>
+            Bangkok, TH <time></time>
+          </div>
+          <a class="explore" href="#introduction"><span class="mouse" aria-hidden="true"></span> Scroll to explore</a>
+          <button class="motion" type="button" aria-label="Pause motion" title="Pause motion"><span></span></button>
+        </div>
+      </div>
+      <span id="introduction" aria-hidden="true"></span>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="selected">
+      <h2 id="selected">Selected <em>work</em></h2>
+      <div class="projects">
+        <button data-project="bevita">
+          <span class="poster"><img src="bevita.webp" alt="Bevita campaign artwork" loading="lazy"></span>
+          <strong>Bevita</strong><span>Graphic Design</span>
+        </button>
+        <button data-project="film">
+          <span class="poster"><img src="film.webp" alt="3D character portrait" loading="lazy"></span>
+          <strong>3D Character Work</strong><span>3D Animation</span>
+        </button>
+        <button data-project="reel">
+          <span class="poster"><img src="reel.webp" alt="Showreel cover" loading="lazy"></span>
+          <strong>Selected Works</strong><span>Motion Graphics</span>
+        </button>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <h2>About <em>me</em></h2>
+      <p lang="th">ผมณรงค์ฤทธิ์ ทำงานด้านกราฟิกและมัลติมีเดียที่ Bevita จบสาขา Computer Graphics &amp; Multimedia จากมหาวิทยาลัยพะเยา ผมชอบใช้กราฟิก โมชั่น และ 3D เล่าเรื่อง โดยใช้ Blender เป็นเครื่องมือหลักในงาน 3D ผลงานจบของผมคือแอนิเมชันสั้นเรื่อง “เงาแห่งเหยี่ยวแสงของราชินี” จากชีวประวัติพระนางจามเทวี</p>
+    </section>
+  </main>
+  <footer><span>Narongrit Panyapad</span><a href="#top">Back to top</a></footer>
+
+  <dialog id="details" data-lenis-prevent aria-labelledby="detail-title">
+    <div class="dialog-head">
+      <h2 id="detail-title"></h2>
+      <form method="dialog"><button aria-label="Close">×</button></form>
+    </div>
+    <div class="media"></div>
+    <p lang="th"></p>
+  </dialog>
+</body>
+</html>
